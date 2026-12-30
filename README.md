@@ -4,6 +4,12 @@
 verifiable results. Submissions are committed to Zcash before judging, a future block determines the jury,
 judges score coded works, and appeal decisions preserve the original scores.
 
+[![2nd place, Records & Verification, Zcash Build Weekend Kazakhstan 2026, 82.29 out of 100](docs/award.svg)](https://buildz.cash/results/30dfa94d-82b3-447f-83e4-4d590b390582)
+
+**2nd place in Records & Verification at Zcash Build Weekend Kazakhstan 2026**: 82.29 / 100 from seven judges.
+[Read all reviews](https://buildz.cash/results/30dfa94d-82b3-447f-83e4-4d590b390582). The judged version is commit
+[`e5da0fd`](https://github.com/mansurkenma54/sealscore/tree/e5da0fd022d4d79ce9f2972301546cdcf87064ab).
+
 Category: **III. Records & Verification**. Built for Zcash Build Weekend Kazakhstan 2026.
 
 **Live Zcash testnet:** https://168-107-88-143.sslip.io — open the published olympiad or verify a sample file.
@@ -213,6 +219,13 @@ wallet, while the same sample on Vercel uses the published testnet records.
   or that a judge is fair.
 - A participant can still tell a judge what they wrote. Codes make this harder, not impossible.
 - It has had no independent security review. See [SECURITY.md](SECURITY.md).
+
+### What the judges asked for next
+
+- **Ballots an organiser cannot leave out.** Today an organiser can omit one judge's opened ballot and the checks still
+  pass. Judges should be able to publish their own opening.
+- **One real school olympiad.** The published runs use test participants and mostly program judges.
+- **A smaller `contests.js`** and no leftovers of the old project name.
 
 ## 8. Demo
 
